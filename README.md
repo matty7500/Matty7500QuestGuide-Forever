@@ -10,24 +10,21 @@ Free questing and levelling addon by Matty7500 for WoW Forever, covering Horde a
 - CurseForge project ID: 1756723
 - Game flavour: WoW Forever
 - Game version: 1.60.1 (addon interface 16001)
-
 Open the CurseForge page, choose Files, and download the newest approved Forever ZIP. Check the filename for its version: CurseForge releases may differ from the v.163 package stored here.
 
 ## Download v.163 from GitHub
 
 [Download Matty7500QuestGuide-Forever-v.163.zip](https://github.com/matty7500/Matty7500QuestGuide-Forever/raw/refs/heads/main/Matty7500QuestGuide-Forever-v.163.zip)
-
 Download this addon ZIP directly. GitHub Code > Download ZIP downloads the repository wrapper, which must be unpacked separately.
 
 ## Manual installation
 
 1. Close World of Warcraft.
 2. Extract the downloaded addon ZIP.
-3. Put the single Matty7500QuestGuide folder inside World of Warcraft/_forever_/Interface/AddOns/.
+3. Put the single Matty7500QuestGuide folder inside `World of Warcraft/_forever_/Interface/AddOns/`.
 4. Check that Interface/AddOns/Matty7500QuestGuide/Matty7500QuestGuide.toc exists, without an extra nested folder.
 5. Start WoW Forever and enable Matty7500 Quest Guide in the character selection AddOns list.
 6. Log in and use /qg options to open settings.
-
 When updating, back up your existing addon folder and replace it with the new Matty7500QuestGuide folder while the game is closed. Keep your WTF folder to retain saved character settings and progress. Restart the game fully after installing.
 
 ## Features
@@ -39,7 +36,6 @@ When updating, back up your existing addon folder and replace it with the new Ma
 - Gear and quest reward advice, travel helpers, trainer information and Hardcore safety tools.
 - Quest search, world map filters and Classic Parchment / Midnight themes.
 - Built-in WoW Forever quest data. Questie and QuestieDB are not required.
-
 Shortest Path Forever is optional and provides additional long-distance travel routing.
 
 ## Useful commands
